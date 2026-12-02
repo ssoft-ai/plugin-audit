@@ -1,0 +1,11 @@
+{
+  "name": "plugin-audit",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Reports what each installed Claude Code plugin adds to every request, and the plugins left unused",
+  "license": "MIT",
+  "author": "Andrei Stepanov",
+  "repository": "github:ssoft-ai/plugin-audit",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
